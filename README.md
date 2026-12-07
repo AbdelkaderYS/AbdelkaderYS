@@ -10,6 +10,6 @@ Statistician from Niger working across statistics, machine learning and AI engin
 
 **Publication:** QLoRA fine-tuning for financial NLP, IEEE ICMLT 2026.
 
-Previously at the UNECA Sub-Regional Office for West Africa and Niger's National Institute of Statistics, and now at [AlfajarSoft](https://alfajarsoft.com). MSc in Mathematical Sciences, AIMS Rwanda, and MSc in Applied Statistics, University of Constantine 1.
+Previously at the UNECA Sub-Regional Office for West Africa and Niger's National Institute of Statistics, and now at [AlfajarSoft](https://alfajarsoft.com). Two MSc degrees: Mathematical Sciences (AIMS Rwanda) and Applied Statistics (University of Constantine 1).
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/abdelkader-saley-31863b213)
